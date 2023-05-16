@@ -1,5 +1,5 @@
 # User Register
-## WARNING! This feature is not fully finished
+### WARNING! This feature is not fully finished
 ***
 
 If you want to use the current User Register
