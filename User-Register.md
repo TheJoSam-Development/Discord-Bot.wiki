@@ -42,6 +42,6 @@ register.get_user_by_id(user_id[str]) # Discord user ID as input
 ```
 
 ***
-## NOTE
+### NOTE
 This is still an early version and will be modified heavily,
 so watch after updates that changed the Register this page
